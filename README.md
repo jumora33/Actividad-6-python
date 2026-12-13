@@ -1,1 +1,3 @@
-# Actividad-6-python
+Estudiante: Juan José Mora Nieto
+Docente: Walter Hugo Arboleda Mazo
+Universidad Nacional de Colombia
